@@ -31,6 +31,13 @@ DashBoardMetasPessoais/
 
 ## 🚀 Como executar localmente
 
+### Opção rápida no Windows (`.bat`)
+
+Dê um duplo clique em **`iniciar-bananagoal.bat`** na raiz do projeto:
+- Carrega automaticamente as variáveis de `.env` (se existir).
+- Permite escolher entre **PostgreSQL** (`[1]`) ou **modo rápido em memória H2** (`[2]`).
+- Detecta automaticamente se a porta `8080` ou `5173` estiver ocupada, sobe Backend + Frontend em janelas separadas e abre o navegador automaticamente.
+
 ### 1. Banco de Dados (PostgreSQL)
 
 Crie um banco chamado `bananagoal` no PostgreSQL (ou use `docker compose up -d`):
