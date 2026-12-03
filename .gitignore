@@ -28,3 +28,9 @@ frontend/dist-ssr/
 .DS_Store
 Thumbs.db
 *.log
+
+# Scripts locais .bat para iniciar/reiniciar o site
+*[Ii]niciar*.bat
+*[Rr]einiciar*.bat
+*[Ss]tart*.bat
+*[Rr]estart*.bat
